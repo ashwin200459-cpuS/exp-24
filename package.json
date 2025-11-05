@@ -1,0 +1,15 @@
+{
+  "name": "role_based_access_control",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.4.5",
+    "bcryptjs": "^2.4.3"
+  }
+}
